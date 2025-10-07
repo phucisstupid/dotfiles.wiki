@@ -1,4 +1,4 @@
-### Option 1: One-liner script
+## Option 1: One-liner script
 
 If you don’t want to do all of installation manually, use my script:
 
@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/phucisstupid/dotflow/main/nix.sh | 
 
 > See the script here: [nix.sh](https://github.com/phucisstupid/dotflow/blob/main/nix.sh)
 
-### Option 2: Manual setup
+## Option 2: Manual setup
 
 1. [Install Nix](https://github.com/DeterminateSystems/nix-installer)
 2. Clone `dotfiles`:
